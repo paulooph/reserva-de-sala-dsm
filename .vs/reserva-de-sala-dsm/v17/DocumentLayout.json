@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\views\\usuario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\views\\usuario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\views\\usuario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\views\\usuario\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,32 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UsuarioRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
-              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
-              "ToolTip": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
-              "RelativeToolTip": "reserva-de-sala-dsm\\Repositories\\UsuarioRepository.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAswBUAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T00:27:02.6Z",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Usuario\\Details.cshtml",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Views\\Usuario\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Usuario\\Details.cshtml",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Views\\Usuario\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T01:14:50.073Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IUsuarioRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
-              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
-              "ToolTip": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
-              "RelativeToolTip": "reserva-de-sala-dsm\\Interfaces\\IUsuarioRepository.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Usuario\\Delete.cshtml",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Views\\Usuario\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Usuario\\Delete.cshtml",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Views\\Usuario\\Delete.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-09T01:13:24.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Paulo Leme\\Desktop\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAwwGMAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-02T00:20:37.531Z",
+              "WhenOpened": "2025-10-08T23:44:43.355Z",
               "EditorCaption": ""
             }
           ]
