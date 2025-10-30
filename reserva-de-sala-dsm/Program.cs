@@ -3,6 +3,7 @@ using reserva_de_sala_dsm.Data;
 using reserva_de_sala_dsm.Interfaces;
 using reserva_de_sala_dsm.Repositories;
 using reserva_de_sala_dsm.Services;
+using reserva_de_sala_dsm.Services.Strategy;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -17,6 +18,11 @@ builder.Services.AddScoped<ISalaRepository, SalaRepository>();
 
 builder.Services.AddScoped<IUsuarioService, UsuarioService>();
 builder.Services.AddScoped<ISalaService, SalaService>();
+
+builder.Services.AddScoped<IReservaRepository, ReservaRepository>();
+
+builder.Services.AddScoped<ValidadorDeReservaCapacidade>();
+builder.Services.AddScoped<ValidadorDeReservaHorario>();
 
 var app = builder.Build();
 

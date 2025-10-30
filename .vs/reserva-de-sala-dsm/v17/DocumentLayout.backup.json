@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\Paulo Leme\\OneDrive\\Fatec BP\\Aulas\\reserva-de-sala-dsm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\onedrive\\fatec bp\\aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|c:\\users\\paulo leme\\onedrive\\fatec bp\\aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\services\\reservasfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E00B572C-9FC9-4674-9220-68ABD5D1A71B}|reserva-de-sala-dsm\\reserva-de-sala-dsm.csproj|solutionrelative:reserva-de-sala-dsm\\services\\reservasfacade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\Paulo Leme\\OneDrive\\Fatec BP\\Aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\Paulo Leme\\OneDrive\\Fatec BP\\Aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "reserva-de-sala-dsm\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-23T01:03:54.341Z",
+              "Title": "ReservasFacade.cs",
+              "DocumentMoniker": "C:\\Users\\Paulo Leme\\OneDrive\\Fatec BP\\Aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Services\\ReservasFacade.cs",
+              "RelativeDocumentMoniker": "reserva-de-sala-dsm\\Services\\ReservasFacade.cs",
+              "ToolTip": "C:\\Users\\Paulo Leme\\OneDrive\\Fatec BP\\Aulas\\reserva-de-sala-dsm\\reserva-de-sala-dsm\\Services\\ReservasFacade.cs",
+              "RelativeToolTip": "reserva-de-sala-dsm\\Services\\ReservasFacade.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAwGQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T00:44:23.878Z",
               "EditorCaption": ""
             }
           ]
